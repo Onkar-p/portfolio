@@ -2,938 +2,765 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Onkar Purjalkar | ML Engineer Portfolio</title>
+  <!-- SEO Meta Tags -->
+<meta name="description"
+  content="Onkar Purjalkar — Machine Learning Engineer and Data Science & Analytics Intern. Explore my projects, technical skills, experience and achievements.">
+
+<meta name="keywords"
+  content="Onkar Purjalkar, Machine Learning Engineer, Data Science, AI, Python, ML Projects, Portfolio">
+
+<meta name="author" content="Onkar Purjalkar">
+
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph Meta Tags (WhatsApp, LinkedIn, Facebook) -->
+<meta property="og:type" content="website">
+
+<meta property="og:title"
+  content="Onkar Purjalkar | Machine Learning Engineer">
+
+<meta property="og:description"
+  content="Explore my portfolio showcasing Machine Learning, Artificial Intelligence, Data Science projects, technical skills and professional experience.">
+
+<meta property="og:url"
+  content="https://onkar-purjalkar.vercel.app/">
+
+<meta property="og:image"
+  content="https://onkar-purjalkar.vercel.app/assets/preview.png">
+
+<meta property="og:image:width" content="1200">
+
+<meta property="og:image:height" content="630">
+
+<meta property="og:image:alt"
+  content="Onkar Purjalkar - Machine Learning Engineer Portfolio">
+
+<meta property="og:site_name" content="Onkar Purjalkar Portfolio">
+
+<!-- Twitter / X Preview -->
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title"
+  content="Onkar Purjalkar | ML Engineer">
+
+<meta name="twitter:description"
+  content="Machine Learning Engineer | Data Science & Analytics Intern | Explore my AI and ML projects.">
+
+<meta name="twitter:image"
+  content="https://onkar-purjalkar.vercel.app/assets/preview.png">
+
+<!-- Theme Color -->
+<meta name="theme-color" content="#070b14">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Onkar Purjalkar - Machine Learning and AI developer. Projects include AIVICS, MindCare.ai Mental Health Score Predictor, and Vayu-Mitra Air Quality Prediction System." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    content="Onkar Purjalkar — Machine Learning Engineer, Data Science and Analytics Intern. Explore my projects, skills and experience.">
+  <meta name="theme-color" content="#070b14">
+  <title>Onkar Purjalkar | ML Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet" />
-    <meta name="google-site-verification" content="tzaYJg1J13HszX6w7OHfiPlX_4eWme7WW1t5IiEHD-w" />
-  <link rel="stylesheet" href="style.css" />
-  <!-- Devicons for programming language icons -->
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- Animated background canvas -->
-  <canvas id="bg-canvas"></canvas>
+  <div class="background-glow"></div>
 
-  <!-- Navigation -->
-  <nav id="navbar">
+  <!-- NAVIGATION -->
+  <header class="navbar" id="navbar">
     <div class="nav-container">
-      <div class="nav-logo">
-        <span class="logo-bracket" href="#home">&lt;</span>
-        <span class="logo-text" href="#home">OP</span>
-        <span class="logo-bracket" href="#home">/&gt;</span>
-      </div>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
-        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
-        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
-        <li><a href="#experience" class="nav-link" id="nav-experience">Experience</a></li>
-        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+      <a href="#home" class="logo">&lt;<span>OP</span>/&gt;</a>
 
-        <li>
-          <a href="#education" class="nav-link" id="nav-education">
-            Education
-          </a>
-        </li>
-        <li>
-          <a href="#certifications" class="nav-link" id="nav-certifications">
-            Certifications
-          </a>
-        </li>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
 
-        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
-
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-          <span></span><span></span><span></span>
-        </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certificates</a>
+        <a href="Onkar_Purjalkar_Resume.pdf" class="nav-link " >Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <!-- ═══════════════ HERO ═══════════════ -->
-  <section id="home" class="hero">
-    <div class="hero-content">
-      <div class="hero-badge">
-        <span class="badge-dot"></span>
-        Open to Internships &amp; opportunity
-      </div>
-      <h1 class="hero-title">
-        Hi, I'm <span class="gradient-text">Onkar</span><br />
-        <span class="typewriter-wrapper">
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="availability">
+          <span class="availability-dot"></span>
+          Open to Internships & Opportunities
+        </div>
+
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-title">Onkar <span class="gradient-text">Purjalkar</span></h1>
+
+        <div class="role-line">
+          <span>I'm a </span>
           <span id="typewriter"></span><span class="cursor">|</span>
-        </span>
-      </h1>
-      <p class="hero-subtitle">
-        B.Tech IT Student building intelligent systems with Machine Learning,
-        Data science &amp; AI. Turning ideas into impactful technology.
-      </p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary" id="hero-view-projects">View My Work</a>
-        <a href="#contact" class="btn btn-outline" id="hero-contact">Let's Connect</a>
-        <a href="Onkar_Purjalkar_Resume.pdf" download class="btn btn-outline" id="hero-resume">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
-          </svg>
-          Download Resume
-        </a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat">
-          <span class="stat-number">3+</span>
-          <span class="stat-label">Major Projects</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat">
-          <span class="stat-number">10+</span>
-          <span class="stat-label">Tech Skills</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat">
-          <span class="stat-number">6 Month </span>
-          <span class="stat-label"> Experiences</span>
-        </div>
-      </div>
-    </div>
-    <div class="hero-visual">
-
-
-
-
-      <!-- Glowing center avatar -->
-
-      <!-- Animated center profile photo -->
-      <div class="avatar-core">
-        <div class="core-ripple rip-1"></div>
-        <div class="core-ripple rip-2"></div>
-
-        <div class="avatar-photo-frame">
-          <img src="assets/passport_photo.png" alt="Onkar Purjalkar" class="avatar-photo" />
-        </div>
-      </div>
-
-
-    </div>
-  </section>
-
-  <!-- ═══════════════ ABOUT ═══════════════ -->
-  <section id="about" class="about section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">Who I Am</span>
-        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-card glass-card">
-          <div class="about-icon">🎓</div>
-          <h3>Education</h3>
-          <p>B.Tech IT Student with a deep passion for Machine Learning, Data Science , and building AI-driven systems
-            that solve real-world problems.</p>
-        </div>
-        <div class="about-card glass-card">
-          <div class="about-icon">💡</div>
-          <h3>What I Build</h3>
-          <p>From machine learning predictive models to full AI virtual assistants with voice, vision and automation — I
-            engineer end-to-end intelligent systems.</p>
-        </div>
-        <div class="about-card glass-card">
-          <div class="about-icon">🚀</div>
-          <h3>My Goal</h3>
-          <p>To build AI systems that feel magical. Currently seeking opportunities to grow as an ML Engineer and
-            contribute to cutting-edge AI products.</p>
-        </div>
-      </div>
-      <div class="about-story glass-card">
-        <div class="story-text">
-          <h3>My Journey</h3>
-          <p>
-            Hi, I'm <strong>Onkar Purjalkar</strong> — a <strong>B.Tech IT &amp; AIML student</strong> who is deeply
-            passionate about <strong>Python, Machine Learning, and Software Development</strong>. From day one,
-            I've loved turning data into intelligence and ideas into working applications.
-          </p>
-          <p>
-            I am currently working as a <strong>Data Science &amp; Analytics Intern at LogicVeda Technologies</strong>.
-            I also have internship experience at <strong>Fourise Software Solutions</strong> in Data Science
-            and <strong>Jobito</strong> in Software Testing, along with hands-on knowledge of
-            <strong>Flask, SQL, NumPy, Pandas, PHP,</strong> and <strong>MySQL</strong>.
-          </p>
-          <p>
-            My goal is to grow as both a <strong>Software Developer</strong> and a <strong>Machine Learning
-              Engineer</strong> — creating innovative, impactful solutions that make a real difference.
-          </p>
-          <div class="about-tags">
-            <span class="tag">Machine Learning</span>
-            <span class="tag">AI &amp; DS</span>
-            <span class="tag">web development</span>
-            <span class="tag">Flask</span>
-            <span class="tag">PHP</span>
-            <span class="tag">MySQL / SQL</span>
-            <span class="tag">preprocessing</span>
-            <span class="tag">Data Science</span>
-            <span class="tag">Python Dev</span>
-          </div>
-        </div>
-        <div class="story-visual">
-          <div class="code-block">
-            <div class="code-header">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-              <span class="code-filename">onkar.py</span>
-            </div>
-            <pre class="code-content"><code><span class="code-keyword">class</span> <span class="code-class">OnkarPurjalkar</span>:
-  <span class="code-keyword">def</span> <span class="code-func">__init__</span>(self):
-    self.name   = <span class="code-str">"Onkar Purjalkar"</span>
-    self.role   = <span class="code-str">"ML Engineer"</span>
-    self.degree = <span class="code-str">"B.Tech"</span>
-    self.skills = [<span class="code-str">"Python"</span>, <span class="code-str">"ML"</span>,
-                   <span class="code-str">"CV"</span>, <span class="code-str">"Voice AI"</span>]
-    self.exp    = <span class="code-str">"Data Science &amp; Analytics @ LogicVeda"</span>
-
-  <span class="code-keyword">def</span> <span class="code-func">build</span>(self, idea):
-    model = RandomForest().<span class="code-func">fit</span>(data)
-    aivics = AIVICS().<span class="code-func">activate</span>()
-    <span class="code-keyword">return</span> <span class="code-str">"🚀 Shipped!"</span></code></pre>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════ SKILLS ═══════════════ -->
-  <section id="skills" class="skills section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">What I Know</span>
-        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
-      </div>
-      <div class="skills-grid">
-
-        <div class="skill-card glass-card" id="skill-python">
-          <div class="skill-icon-wrapper" style="--clr: #3776AB">
-            <svg viewBox="0 0 48 48" class="skill-svg" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M24 4C13 4 13.5 9 13.5 9L13.5 14H24.2V15.5H9S4 14.9 4 26C4 37.1 8.3 36.7 8.3 36.7H11V31.4S10.8 27 15.3 27H26.7S31 27.1 31 22.8V10.2S31.7 4 24 4Z"
-                fill="#3776AB" />
-              <path
-                d="M24 44C35 44 34.5 39 34.5 39L34.5 34H23.8V32.5H39S44 33.1 44 22C44 10.9 39.7 11.3 39.7 11.3H37V16.6S37.2 21 32.7 21H21.3S17 20.9 17 25.2V37.8S16.3 44 24 44Z"
-                fill="#FFD43B" />
-              <circle cx="17.5" cy="11.5" r="2" fill="white" />
-              <circle cx="30.5" cy="36.5" r="2" fill="white" />
-            </svg>
-          </div>
-
-          <h3 class="skill-name">Python</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:92%;--clr:#3776AB"></div>
-          </div>
-          <span class="skill-level">Advanced</span>
         </div>
 
-        <div class="skill-card glass-card" id="skill-ml">
-          <div class="skill-icon-wrapper" style="--clr:#FF6B35"><span class="skill-emoji">🧠</span></div>
-          <h3 class="skill-name">Machine Learning</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:84%;--clr:#FF6B35"></div>
-          </div>
-          <span class="skill-level">Intermediate</span>
-        </div>
-
-        <div class="skill-card glass-card" id="skill-sklearn">
-          <div class="skill-icon-wrapper" style="--clr:#F89939"><i class="devicon-scikitlearn-plain colored "></i></div>
-          <h3 class="skill-name">Scikit-Learn</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:82%;--clr:#F89939"></div>
-          </div>
-          <span class="skill-level">Intermediate</span>
-        </div>
-
-        <div class="skill-card glass-card" id="skill-numpy">
-          <div class="skill-icon-wrapper" style="--clr:#4DABF7"><i class="devicon-numpy-plain colored "></i></div>
-          <h3 class="skill-name">NumPy</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:88%;--clr:#4DABF7"></div>
-          </div>
-          <span class="skill-level">Advanced</span>
-        </div>
-
-        <div class="skill-card glass-card" id="skill-pandas">
-          <div class="skill-icon-wrapper" style="--clr:#7B61FF"><i class="devicon-pandas-plain colored "></i></div>
-          <h3 class="skill-name">Pandas</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:87%;--clr:#7B61FF"></div>
-          </div>
-          <span class="skill-level">Advanced</span>
-        </div>
-
-        <div class="skill-card glass-card" id="skill-matplotlib">
-          <div class="skill-icon-wrapper" style="--clr:#11557C"><i class="devicon-matplotlib-plain colored "></i></div>
-          <h3 class="skill-name">Matplotlib</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:80%;--clr:#11A9DC"></div>
-          </div>
-          <span class="skill-level">Intermediate</span>
-        </div>
-
-        <div class="skill-card glass-card" id="skill-streamlit">
-          <div class="skill-icon-wrapper" style="--clr:#FF4B4B"><i class="devicon-streamlit-plain colored "></i></div>
-          <h3 class="skill-name">Streamlit</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:86%;--clr:#FF4B4B"></div>
-          </div>
-          <span class="skill-level">intermediate</span>
-        </div>
-
-        <div class="skill-card glass-card" id="skill-mysql">
-          <div class="skill-icon-wrapper" style="--clr:#4479A1"><i class="devicon-mysql-original colored "></i></div>
-          <h3 class="skill-name">MySQL</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:75%;--clr:#4479A1"></div>
-          </div>
-          <span class="skill-level">Intermediate</span>
-        </div>
-
-        <div class="skill-card glass-card" id="skill-html">
-          <div class="skill-icon-wrapper" style="--clr:#E34F26"><i class="devicon-html5-plain colored orb-icon"></i>
-          </div>
-          <h3 class="skill-name">HTML &amp; CSS</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:80%;--clr:#E34F26"></div>
-          </div>
-          <span class="skill-level">Proficient</span>
-        </div>
-
-        <div class="skill-card glass-card" id="skill-js">
-          <div class="skill-icon-wrapper" style="--clr:#F7DF1E"><i
-              class="devicon-javascript-plain colored orb-icon"></i></div>
-          <h3 class="skill-name">JavaScript</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:74%;--clr:#F7DF1E"></div>
-          </div>
-          <span class="skill-level">Intermediate</span>
-        </div>
-        <div class="skill-card glass-card" id="skill-js">
-          <div class="skill-icon-wrapper" style="--clr:#ED8B00">
-            <i class="devicon-java-plain colored orb-icon"></i>
-          </div>
-          <h3 class="skill-name">Java</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:74%;--clr:#F7DF1E"></div>
-          </div>
-          <span class="skill-level">Intermediate</span>
-        </div>
-        <div class="skill-card glass-card" id="skill-github">
-          <div class="skill-icon-wrapper" style="--clr:#FFFFFF">
-            <i class="devicon-github-original colored orb-icon"></i>
-          </div>
-          <h3 class="skill-name">GitHub</h3>
-          <div class="skill-bar-wrapper">
-            <div class="skill-bar" style="--pct:60%;--clr:#FFFFFF"></div>
-          </div>
-          <span class="skill-level">Moderate</span>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════ EXPERIENCE ═══════════════ -->
-  <section id="experience" class="experience section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">Work History</span>
-        <h2 class="section-title">My <span class="gradient-text">Experience</span></h2>
-      </div>
-
-
-      <section id="experience" class="experience section">
-        <div class="container">
-
-
-          <div class="timeline">
-
-            <div class="timeline-item glass-card" id="exp-logicveda">
-              <div class="timeline-left">
-                <div class="timeline-logo">
-                  <span class="tl-icon"><img src="assets/logic.png" alt="Fourise Software Solutions logo"
-                      style="width:100%;height:100%;object-fit:contain;border-radius:10px;background:#ffffff;padding:4px;margin-top:13px ;box-sizing:border-box;"></span>
-                </div>
-                <div class="timeline-line"></div>
-              </div>
-              <div class="timeline-right">
-                <div class="exp-header">
-                  <div>
-                    <h3 class="exp-role">Data Science &amp; Analytics Intern</h3>
-                    <p class="exp-company">LogicVeda Technologies</p>
-                  </div>
-                  <div class="exp-meta">
-                    <span class="exp-badge">Internship</span>
-                    <span class="exp-duration">⏱️ dec 2026 - Present </span>
-                  </div>
-                </div>
-                <p class="exp-desc">
-                  Currently working as a Data Science & Analytics Intern at LogicVeda Technologies, gaining hands-on
-                  experience in data analysis, data preprocessing, exploratory data analysis (EDA), and machine
-                  learning. Applying Python and its libraries, including NumPy, Pandas, Matplotlib, and Scikit-learn, to
-                  analyze datasets, identify patterns, extract meaningful insights, and develop data-driven solutions.
-                  Strengthening practical knowledge of statistical analysis, data visualization, and machine learning
-                  techniques while working on real-world data science tasks.
-                </p>
-                <div class="exp-skills">
-                  <span class="exp-skill-tag">Data Science</span>
-                  <span class="exp-skill-tag">Data Analytics</span>
-                  <span class="exp-skill-tag">Analytical Skills</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="timeline-item glass-card" id="exp-fourise">
-              <div class="timeline-left">
-                <div class="timeline-logo" aria-label="Fourise Software Solutions logo">
-                  <img src="assets/image.png" alt="Fourise Software Solutions logo"
-                    style="width:100%;height:100%;object-fit:contain;border-radius:10px;background:#ffffff;padding:4px;box-sizing:border-box;">
-                </div>
-                <div class="timeline-line"></div>
-              </div>
-
-              <div class="timeline-right">
-                <div class="exp-header">
-                  <div>
-                    <h3 class="exp-role">Data Science Intern</h3>
-                    <p class="exp-company">Fourise Software Solutions Pvt. Ltd.</p>
-                  </div>
-
-                  <div class="exp-meta">
-                    <span class="exp-badge">Internship</span>
-                    <span class="exp-duration">⏱️ july 2026 - sep 2026 </span>
-                  </div>
-                </div>
-
-                <p class="exp-desc">
-                  Worked as a Data Science Intern at Fourise Software Solutions Pvt. Ltd.,
-                  gaining practical experience in data analysis, data preprocessing, and
-                  machine learning. Utilized Python libraries such as NumPy, Pandas,
-                  Matplotlib, and Scikit-learn to analyze datasets, perform exploratory
-                  data analysis (EDA), extract meaningful insights, and build and evaluate
-                  machine learning models. Collaborated with the team to develop
-                  data-driven solutions and strengthen practical data science skills.
-                </p>
-
-                <div class="exp-skills">
-                  <span class="exp-skill-tag">Machine Learning</span>
-                  <span class="exp-skill-tag">Model Training</span>
-                  <span class="exp-skill-tag">Data Preprocessing</span>
-                  <span class="exp-skill-tag">EDA</span>
-                  <span class="exp-skill-tag">Data Analysis</span>
-                  <span class="exp-skill-tag">Python</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </section>
-      <div class="container">
-        <div class="timeline">
-          <div class="timeline-item glass-card" id="exp-jobito">
-            <div class="timeline-left">
-              <div class="timeline-logo">
-                <span class="tl-icon">🧪</span>
-              </div>
-              <div class="timeline-line"></div>
-            </div>
-            <div class="timeline-right">
-              <div class="exp-header">
-                <div>
-                  <h3 class="exp-role">Software Tester</h3>
-                  <p class="exp-company">Jobito</p>
-                </div>
-                <div class="exp-meta">
-                  <span class="exp-badge">Internship</span>
-                  <span class="exp-duration">⏱️ 2 Months</span>
-                </div>
-              </div>
-              <p class="exp-desc">
-                Worked as a Software Quality Assurance Tester at Jobito, performing manual and functional testing on
-                web-based applications. Responsible for writing and executing test cases, identifying bugs, tracking
-                defects, and collaborating with the development team to ensure high software quality and smooth user
-                experience.
-              </p>
-              <div class="exp-skills">
-                <span class="exp-skill-tag">Manual Testing</span>
-                <span class="exp-skill-tag">Test Cases</span>
-                <span class="exp-skill-tag">Bug Tracking</span>
-                <span class="exp-skill-tag">QA Process</span>
-                <span class="exp-skill-tag">Defect Reporting</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════ PROJECTS ═══════════════ -->
-  <section id="projects" class="projects section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">What I've Built</span>
-        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
-      </div>
-      <div class="projects-grid">
-
-        <!-- ── Project 2: MindCare.ai ── -->
-        <div class="project-card glass-card ml-project-card" id="project-mindcare">
-          <a class="project-preview-link" href="https://mindscore-ai-nd.onrender.com" target="_blank"
-            rel="noopener noreferrer" aria-label="Open MindCare.ai live demo"><img class="project-preview"
-              src="assets/mindcare-preview.png" alt="MindCare.ai mental well-being assessment interface preview"
-              loading="lazy"></a>
-          <div class="project-glow" style="--glow:#A78BFA"></div>
-          <div class="project-header">
-            <div class="project-icon" style="background:linear-gradient(135deg,#7B61FF,#E040FB)">🧠</div>
-            <div class="project-badges">
-              <span class="project-badge">Machine Learning</span>
-              <span class="project-badge">Health Awareness</span>
-              <span class="project-badge">Python</span>
-            </div>
-          </div>
-          <h3 class="project-title">MindCare.ai – Mental Health Score Predictor</h3>
-          <p class="project-desc">
-            A machine learning application that estimates a mental health score on a
-            <strong>0–10 scale</strong> from lifestyle and daily-habit factors such as sleep,
-            stress, study habits, and screen time. It presents supportive precautions and
-            suggestions based on the model's prediction. It is an awareness tool, not a clinical diagnosis.
-          </p>
-          <div class="project-tech">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Pandas</span>
-            <span class="tech-tag">NumPy</span>
-            <span class="tech-tag">Scikit-learn</span>
-            <span class="tech-tag">Machine Learning</span>
-            <span class="tech-tag">Random Forest</span>
-          </div>
-          <div class="project-features">
-            <div class="feature">✅ Mental health score prediction (0–10)</div>
-            <div class="feature">✅ Lifestyle and habit-based inputs</div>
-            <div class="feature">✅ Personalized precautions and suggestions</div>
-            <div class="feature">✅ Simple, user-friendly interface</div>
-          </div>
-          <div class="project-links">
-
-            <a class="btn btn-outline" href="https://github.com/Onkar-p/mental_health_score-" target="_blank"
-              rel="noopener noreferrer" aria-label="View MindCare.ai source code on GitHub">
-              <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub
-            </a>
-          </div>
-        </div>
-        <!-- ── Project 3: Vayu-Mitra ── -->
-
-
-
-
-        <!-- ── Project 3: Vayu-Mitra ── -->
-        <div class="project-card glass-card ml-project-card" id="project-vayu-mitra">
-          <div class="project-preview-link"><img class="project-preview" src="assets/vayu-mitra-preview.png"
-              alt="Vayu Mitra air quality prediction dashboard preview" loading="lazy"></div>
-          <div class="project-glow" style="--glow:#00D4AA"></div>
-          <div class="project-header">
-            <div class="project-icon" style="background:linear-gradient(135deg,#00D4AA,#00A3E0)">🌿</div>
-            <div class="project-badges">
-              <span class="project-badge">Machine Learning</span>
-              <span class="project-badge">Environment</span>
-              <span class="project-badge">Python</span>
-            </div>
-          </div>
-          <h3 class="project-title">Vayu-Mitra – Air Quality Prediction System</h3>
-          <p class="project-desc">
-            An air-quality monitoring and prediction project designed to help users understand
-            pollution levels and potential risks. It uses <strong>Random Forest and Linear Regression</strong>
-            with environmental data to estimate air-quality trends and present clear, actionable advisories.
-          </p>
-          <div class="project-tech">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Random Forest</span>
-            <span class="tech-tag">Linear Regression</span>
-            <span class="tech-tag">Pandas</span>
-            <span class="tech-tag">NumPy</span>
-            <span class="tech-tag">Flask</span>
-          </div>
-          <div class="project-features">
-            <div class="feature">✅ Air Quality Index prediction</div>
-            <div class="feature">✅ Environmental data preprocessing</div>
-            <div class="feature">✅ Pollution insights and advisories</div>
-            <div class="feature">✅ Web-based prediction interface</div>
-          </div>
-          <div class="project-links">
-            <a class="btn btn-outline" href="https://github.com/Onkar-p/air-quality-predictor" target="_blank"
-              rel="noopener noreferrer" aria-label="View Vayu-Mitra source code on GitHub">
-              <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub
-            </a>
-          </div>
-        </div>
-
-        <!-- ── Project 3: AIVICS ── -->
-        <div class="project-card glass-card wide-card" id="project-aivics">
-          <div class="project-glow" style="--glow: #7B61FF"></div>
-          <div class="aivics-inner">
-            <div class="aivics-left">
-              <div class="project-header">
-                <div class="project-icon" style="background: linear-gradient(135deg,#7B61FF,#E040FB)">🤖</div>
-                <div class="project-badges">
-                  <span class="project-badge">AI</span>
-                  <span class="project-badge">Computer Vision</span>
-                  <span class="project-badge">Voice</span>
-                  <span class="project-badge">Automation</span>
-                </div>
-              </div>
-              <h3 class="project-title">AIVICS</h3>
-              <p class="project-subtitle">AI-Enhanced Virtual Interaction &amp; Control System</p>
-              <p class="project-desc">
-                An Alexa-like AI-powered virtual assistant designed to perform intelligent tasks through
-                <strong>voice commands</strong>, <strong>computer vision</strong>, and <strong>full system
-                  automation</strong>.
-                Integrates multiple Python libraries and APIs to deliver real-time, hands-free smart control.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">OpenCV</span>
-                <span class="tech-tag">MediaPipe</span>
-                <span class="tech-tag">SpeechRecognition</span>
-                <span class="tech-tag">pyttsx3</span>
-                <span class="tech-tag">Bootstrap API</span>
-                <span class="tech-tag">Python</span>
-              </div>
-            </div>
-            <div class="aivics-right">
-              <h4 class="features-heading">⚡ Key Features</h4>
-              <div class="features-list">
-                <div class="feature-pill">🎤 Hotword Detection</div>
-                <div class="feature-pill">✋ Air Canvas (Hand Tracking)</div>
-                <div class="feature-pill">📷 Camera Control</div>
-                <div class="feature-pill">🌐 Open Websites &amp; Apps</div>
-                <div class="feature-pill">🎨 AI Image Generation</div>
-                <div class="feature-pill">🔋 Battery Monitoring</div>
-                <div class="feature-pill">👁️ Eye Mouse Control</div>
-                <div class="feature-pill">🔊 Volume Control</div>
-                <div class="feature-pill">📶 Internet Speed Check</div>
-                <div class="feature-pill">📧 Email / SMS / WhatsApp</div>
-                <div class="feature-pill">📞 Phone Call Trigger</div>
-                <div class="feature-pill">💬 Chatbot Responses</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- EDUCATION SECTION -->
-  <section id="education" class="education section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">My Academic Journey</span>
-        <h2 class="section-title">
-          My <span class="gradient-text">Education</span>
-        </h2>
-      </div>
-
-      <div class="education-grid">
-
-        <!-- B.Tech Education -->
-        <article class="education-card glass-card">
-          <div class="education-top">
-            <div class="education-icon">
-              <i class="fa-solid fa-graduation-cap"></i>
-            </div>
-            <span class="education-date">2025 – 2028</span>
-          </div>
-
-          <h3>Bachelor of Technology</h3>
-          <h4>Information Technology</h4>
-
-          <p class="education-college">
-            <i class="fa-solid fa-building-columns"></i>
-            MGM College of Engineering, Nanded
-          </p>
-
-          <p class="education-description">
-            Pursuing a Bachelor of Technology in Information Technology,
-            building a strong foundation in programming, data structures,
-            algorithms, web technologies, and software engineering.
-            Hands-on projects have strengthened my practical understanding
-            of machine learning, deep learning, and web development.
-          </p>
-
-          <div class="education-footer">
-            <span class="education-grade">
-              <i class="fa-solid fa-chart-line"></i>
-              7.1 CGPA
-            </span>
-            <span class="education-status">Up to 4th Semester</span>
-          </div>
-        </article>
-
-        <!-- Diploma Education -->
-        <article class="education-card glass-card">
-          <div class="education-top">
-            <div class="education-icon diploma-icon">
-              <i class="fa-solid fa-book-open"></i>
-            </div>
-            <span class="education-date">June 2022 – June 2026</span>
-          </div>
-
-          <h3>Diploma</h3>
-          <h4>Information Technology</h4>
-
-          <p class="education-college">
-            <i class="fa-solid fa-building-columns"></i>
-            Government Polytechnic, Nanded
-          </p>
-
-          <p class="education-description">
-            Gained technical knowledge in programming, networking,
-            database management, and computer systems. Developed
-            problem-solving skills and established a strong foundation
-            in software development and web technologies.
-          </p>
-
-          <div class="education-footer">
-            <span class="education-grade">
-              <i class="fa-solid fa-award"></i>
-              85.25%
-            </span>
-            <span class="education-status completed">Completed</span>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- Certifications Section -->
-  <section class="certifications section" id="certifications">
-    <div class="certifications-container">
-      <section id="education" class="education section">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-label">Learning & Growth</span>
-            <h2 class="section-title">
-              My <span class="gradient-text">Certifications</span>
-            </h2>
-          </div>
-
-          <div class="certifications-grid">
-
-            <!-- Certificate 1: IBM -->
-            <article class="education-card glass-card">
-
-              <div class="certificate-top">
-                <div class="education-icon">
-                  <i class="fa-solid fa-brain" title="Machine Learning"></i>
-                </div>
-                <span class="certificate-number">01</span>
-              </div>
-
-              <p class="certificate-provider">IBM</p>
-              <h3>Machine Learning with Python</h3>
-
-              <p class="certificate-description">
-                Learn machine learning concepts and practical implementation
-                using Python.
-              </p>
-
-              <button class="certificate-link" type="button" data-certificate="images/ml.jpeg"
-                data-title="Machine Learning with Python - IBM">
-                View Certificate <span>↗</span>
-              </button>
-
-            </article>
-
-            <!-- Certificate 2: Infosys Springboard -->
-            <article class="education-card glass-card">
-              <div class="certificate-top">
-                <div class="education-icon">
-                  <i class="fa-brands fa-python" title="Python"></i>
-                </div>
-                <span class="certificate-number">02</span>
-              </div>
-
-              <p class="certificate-provider">INFOSYS SPRINGBOARD</p>
-              <h3>Python, NumPy &amp; Pandas</h3>
-
-              <p class="certificate-description">
-                Python programming and essential tools for data analysis
-                and manipulation.
-              </p>
-
-              <button class="certificate-link" type="button" data-certificate="images/image.png"
-                data-title="Python, NumPy &amp; Pandas - Infosys Springboard">
-                View Certificate <span>↗</span>
-              </button>
-            </article>
-
-            <!-- Certificate 3: Udemy -->
-            <article class="education-card glass-card">
-              <div class="certificate-top">
-                <div class="education-icon">
-                  <i class="fa-brands fa-html5" title="HTML"></i>
-                </div>
-                <span class="certificate-number">03</span>
-              </div>
-
-              <p class="certificate-provider">UDEMY</p>
-              <h3>Full Stack Web Development</h3>
-
-              <p class="certificate-description">
-                Web development concepts and application-building skills.
-              </p>
-
-              <button class="certificate-link" type="button" data-certificate="images/1781340922709.jpeg"
-                data-title="Full Stack Web Development - Udemy">
-                View Certificate <span>↗</span>
-              </button>
-            </article>
-
-            <!-- Certificate 4: Spoken Tutorial -->
-            <article class="education-card glass-card">
-              <div class="certificate-top">
-                <div class="education-icon">
-                  <i class="fa-brands fa-php" title="PHP"></i>
-                </div>
-                <span class="certificate-number">04</span>
-              </div>
-
-              <p class="certificate-provider">SPOKEN TUTORIAL</p>
-              <h3>PHP &amp; MySQL</h3>
-
-              <p class="certificate-description">
-                Database fundamentals and server-side development.
-              </p>
-
-              <button class="certificate-link" type="button" data-certificate="images/php.jpeg"
-                data-title="PHP &amp; MySQL - Spoken Tutorial">
-                View Certificate <span>↗</span>
-              </button>
-            </article>
-
-          </div>
-        </div>
-      </section>
-
-
-      <!-- Certificate Preview Popup -->
-      <div class="certificate-modal" id="certificateModal" aria-hidden="true">
-
-        <div class="certificate-modal-content" role="dialog" aria-modal="true" aria-labelledby="certificateTitle">
-
-          <button class="certificate-close" id="closeCertificate" type="button" aria-label="Close certificate">
-            &times;
-          </button>
-
-          <h2 id="certificateTitle">Certificate</h2>
-
-          <img id="certificateImage" src="" alt="Certificate preview">
-
-          <a id="openFullCertificate" href="#" target="_blank" rel="noopener noreferrer">
-            Open full image ↗
+        <p class="hero-description">
+          B.Tech IT student passionate about Machine Learning, Data Science
+          and Artificial Intelligence. I build intelligent systems and turn
+          data-driven ideas into practical solutions.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            Explore My Work
+            <i class="fa-solid fa-arrow-right"></i>
           </a>
 
+          <a href="assets/Onkar_Purjalkar_Resume.pdf" class="btn btn-secondary" download="Onkar_Purjalkar_Resume.pdf">
+            Download Resume
+            <i class="fa-solid fa-download"></i>
+          </a>
+
+          <a href="#contact" class="btn btn-secondary">
+            Let's Connect
+            <i class="fa-regular fa-paper-plane"></i>
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/Onkar-p" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/onkar-purjalkar-b63b74391" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:onkarpurjalkar90.40@gmail.com" aria-label="Email">
+            <i class="fa-regular fa-envelope"></i>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <h3>3<span>+</span></h3>
+            <p>Major Projects</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <h3>10<span>+</span></h3>
+            <p>Technical Skills</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <h3>2<span>+</span></h3>
+            <p>Internships</p>
+          </div>
         </div>
       </div>
 
-      <!-- ═══════════════ CONTACT ═══════════════ -->
-      <section id="contact" class="contact section">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-label">Get In Touch</span>
-            <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+      <div class="hero-visual">
+        <div class="photo-glow"></div>
+        <div class="avatar-frame">
+          <img src="assets/passport_photo.png" alt="Portrait of Onkar Purjalkar" class="avatar-photo">
+        </div>
+        <div class="photo-caption">
+          <span class="caption-dot"></span>
+          Building intelligent solutions
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About">
+        <span>SCROLL TO EXPLORE</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">GET TO KNOW ME</span>
+          <h2>About <span class="gradient-text">Me</span></h2>
+          <p>A little about my journey, interests and goals.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-card">
+            <div class="card-icon purple"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>Education</h3>
+            <p>B.Tech IT student with a strong interest in Machine Learning,
+              Data Science and building AI-driven systems.</p>
+          </article>
+
+          <article class="glass-card about-card">
+            <div class="card-icon teal"><i class="fa-solid fa-lightbulb"></i></div>
+            <h3>What I Build</h3>
+            <p>Machine learning models, predictive applications, data
+              analytics solutions and intelligent software projects.</p>
+          </article>
+
+          <article class="glass-card about-card">
+            <div class="card-icon orange"><i class="fa-solid fa-rocket"></i></div>
+            <h3>My Goal</h3>
+            <p>To grow as a Machine Learning Engineer and contribute to
+              practical AI products that solve real-world problems.</p>
+          </article>
+        </div>
+
+        <div class="journey-card glass-card">
+          <div>
+            <span class="section-kicker">MY JOURNEY</span>
+            <h3>Turning curiosity into <span class="gradient-text">technology</span></h3>
           </div>
-          <div class="contact-wrapper">
-            <div class="contact-info">
-              <p class="contact-intro">
-                I'm open to <strong>internships</strong>, <strong>opportunity</strong> and exciting
-                <strong>ML/AI projects</strong>. Whether you have an opportunity or just want to say hi —
-                my inbox is always open!
-              </p>
-              <div class="contact-items">
-                <a href="mailto:onkarpurjalkar90.40@gmail.com" class="contact-item" id="contact-email">
-                  <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
-                  <div>
-                    <span class="contact-item-label">Email</span>
-                    <span class="contact-item-value">onkarpurjalkar90.40@gmail.com</span>
-                  </div>
-                </a>
-                <a href="https://github.com/onkar-p" target="_blank" rel="noopener" class="contact-item"
-                  id="contact-github">
-                  <div class="contact-item-icon"><i class="devicon-github-plain colored orb-icon"></i></div>
-                  <div>
-                    <span class="contact-item-label">GitHub</span>
-                    <span class="contact-item-value">github.com/onkar-p</span>
-                  </div>
-                </a>
-                <a href="https://linkedin.com/in/onkar-purjalkar-b63b74391" target="_blank" rel="noopener"
-                  class="contact-item" id="contact-linkedin">
-                  <div class="contact-item-icon"><i class="devicon-linkedin-plain colored orb-icon"></i></div>
-                  <div>
-                    <span class="contact-item-label">LinkedIn</span>
-                    <span class="contact-item-value">linkedin.com/in/onkar-purjalkar-b63b74391</span>
-                  </div>
-                </a>
-              </div>
-            </div>
-            <form class="contact-form glass-card" id="contact-form" onsubmit="handleSubmit(event)">
-              <div class="form-group">
-                <label for="name">Your Name</label>
-                <input type="text" id="name" name="name" placeholder="John Doe" required />
-              </div>
-              <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" placeholder="john@example.com" required />
-              </div>
-              <div class="form-group">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5"
-                  placeholder="Tell me about your project or opportunity..." required></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
-                <span>Send Message</span>
-                <span class="btn-icon">🚀</span>
-              </button>
-              <div id="form-success" class="form-success" style="display:none">
-                ✅ Message sent! I'll get back to you soon.
-              </div>
-            </form>
+          <div class="journey-copy">
+            <p>
+              Hi, I'm Onkar Purjalkar — a B.Tech IT student passionate about
+              Python, Machine Learning and Software Development. I enjoy
+              turning data into intelligence and ideas into working applications.
+            </p>
+            <p>
+              I am currently working as a Data Science & Analytics Intern at
+              LogicVeda Technologies. I also have internship experience at
+              Fourise Software Solutions in Data Science and Jobito in
+              Software Testing.
+            </p>
+            <p>
+              My goal is to grow as a Machine Learning Engineer and build
+              innovative, impactful solutions.
+            </p>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- ═══════════════ FOOTER ═══════════════ -->
-      <footer class="footer">
-        <div class="container">
-          <div class="footer-content">
-            <div class="footer-logo">
-              <span class="logo-bracket">&lt;</span>
-              <span class="logo-text">OP</span>
-              <span class="logo-bracket">/&gt;</span>
-            </div>
-            <p class="footer-text">Designed &amp; Built with ❤️ by <strong>Onkar Purjalkar</strong></p>
-            <p class="footer-copy">© 2026 Onkar Purjalkar. All rights reserved.</p>
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">MY TOOLKIT</span>
+          <h2>Technical <span class="gradient-text">Skills</span></h2>
+          <p>Technologies and tools I use to build solutions.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card glass-card"><i class="fa-brands fa-python"></i>
+            <h3>Python</h3><span>Advanced</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-solid fa-brain"></i>
+            <h3>Machine Learning</h3><span>Intermediate</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-solid fa-gears"></i>
+            <h3>Scikit-learn</h3><span>Intermediate</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-solid fa-table"></i>
+            <h3>NumPy</h3><span>Advanced</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-solid fa-chart-column"></i>
+            <h3>Pandas</h3><span>Advanced</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-solid fa-chart-line"></i>
+            <h3>Matplotlib</h3><span>Intermediate</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-solid fa-window-maximize"></i>
+            <h3>Streamlit</h3><span>Intermediate</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-solid fa-database"></i>
+            <h3>MySQL</h3><span>Intermediate</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-brands fa-html5"></i>
+            <h3>HTML & CSS</h3><span>Proficient</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3><span>Intermediate</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-brands fa-java"></i>
+            <h3>Java</h3><span>Intermediate</span>
+          </div>
+          <div class="skill-card glass-card"><i class="fa-brands fa-github"></i>
+            <h3>GitHub</h3><span>Moderate</span>
           </div>
         </div>
-      </footer>
+      </div>
+    </section>
 
-      <script src="app.js"></script>
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">WHERE I'VE WORKED</span>
+          <h2>My <span class="gradient-text">Experience</span></h2>
+          <p>My professional learning journey.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item glass-card">
+            <div class="timeline-marker"></div>
+            <div class="experience-top">
+              <div>
+                <span class="experience-type">CURRENT INTERNSHIP</span>
+                <h3>Data Science & Analytics Intern</h3>
+                <h4>LogicVeda Technologies</h4>
+              </div>
+              <span class="experience-date">Dec 2026 – Present</span>
+            </div>
+            <p>
+              Working on data analysis, preprocessing, exploratory data
+              analysis and machine learning tasks. Using Python, NumPy,
+              Pandas, Matplotlib and Scikit-learn to analyze datasets,
+              identify patterns and develop data-driven solutions.
+            </p>
+            <div class="tag-list">
+              <span>Data Science</span><span>Data Analytics</span>
+              <span>Python</span><span>Machine Learning</span>
+            </div>
+          </article>
+
+          <article class="timeline-item glass-card">
+            <div class="timeline-marker"></div>
+            <div class="experience-top">
+              <div>
+                <span class="experience-type">INTERNSHIP</span>
+                <h3>Data Science Intern</h3>
+                <h4>Fourise Software Solutions Pvt. Ltd.</h4>
+              </div>
+              <span class="experience-date">Jul 2026 – Sep 2026</span>
+            </div>
+            <p>
+              Gained practical experience in data analysis, preprocessing,
+              exploratory data analysis and machine learning. Used Python
+              libraries to analyze datasets, extract insights, and build
+              and evaluate machine learning models.
+            </p>
+            <div class="tag-list">
+              <span>Machine Learning</span><span>Model Training</span>
+              <span>Data Preprocessing</span><span>EDA</span>
+            </div>
+          </article>
+
+          <article class="timeline-item glass-card">
+            <div class="timeline-marker"></div>
+            <div class="experience-top">
+              <div>
+                <span class="experience-type">INTERNSHIP</span>
+                <h3>Software Tester</h3>
+                <h4>Jobito</h4>
+              </div>
+              <span class="experience-date">2 Months</span>
+            </div>
+            <p>
+              Performed manual and functional testing on web applications.
+              Wrote and executed test cases, identified bugs, tracked
+              defects and collaborated with developers to improve quality.
+            </p>
+            <div class="tag-list">
+              <span>Manual Testing</span><span>Test Cases</span>
+              <span>Bug Tracking</span><span>QA Process</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-kicker">MY BEST WORK</span>
+          <h2>Featured <span class="gradient-text">Projects</span></h2>
+          <p>Building intelligent solutions using Machine Learning, AI and Data Science.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- 01. SMARTHIRE -->
+          <article class="project-card glass-card">
+
+            <div class="project-symbol purple">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+
+            <div class="tag-list">
+              <span>AI / ML</span>
+              <span>NLP</span>
+              <span>Recommendation System</span>
+            </div>
+
+            <h3>SmartHire – AI Recruitment Platform</h3>
+
+            <p>
+              An intelligent recruitment platform that automates resume
+              analysis, evaluates candidate skills and recommends relevant
+              job opportunities using traditional Machine Learning,
+              NLP and recommendation algorithms.
+            </p>
+
+            <div class="project-tech">
+              Python · Flask · MySQL · NLP · Scikit-learn · JavaScript
+            </div>
+
+            <ul>
+              <li>Resume uploading and automated parsing.</li>
+              <li>ATS-style resume scoring.</li>
+              <li>Intelligent job recommendation engine.</li>
+              <li>Candidate skill-gap analysis.</li>
+              <li>Candidate and recruiter dashboards.</li>
+              <li>Profile-based ATS resume builder.</li>
+            </ul>
+
+            <div class="project-status">
+              <span class="status-dot"></span>
+              Development in Progress
+            </div>
+
+            <div class="project-actions">
+              <a class="project-btn github-btn" href="https://github.com/Onkar-p/Smart_Hire" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+
+              <a class="project-btn live-btn" href="https://smarthire-umber.vercel.app/" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live Site
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- 02. MINDCARE AI -->
+          <article class="project-card glass-card">
+
+            <div class="project-symbol purple">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <div class="tag-list">
+              <span>Machine Learning</span>
+              <span>Healthcare Awareness</span>
+              <span>Prediction</span>
+            </div>
+
+            <h3>MindCare.ai – Mental Health Score Predictor</h3>
+
+            <p>
+              A machine learning-powered application that estimates
+              a mental health awareness score on a 0–10 scale using
+              lifestyle factors such as sleep, stress, study habits
+              and screen time. Provides supportive suggestions and
+              precautions based on predicted scores.
+            </p>
+
+            <div class="project-tech">
+              Python · Pandas · NumPy · Scikit-learn · Random Forest · Flask
+            </div>
+
+            <ul>
+              <li>Mental health score prediction on a 0–10 scale.</li>
+              <li>Lifestyle-based input analysis.</li>
+              <li>Random Forest machine learning model.</li>
+              <li>Personalized awareness suggestions.</li>
+              <li>Interactive web application.</li>
+            </ul>
+
+            <div class="project-status completed-status">
+              <span class="status-dot"></span>
+              Deployed Application
+            </div>
+
+            <div class="project-actions">
+              <a class="project-btn github-btn" href="https://github.com/Onkar-p" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+
+              <a class="project-btn live-btn" href="https://mindscore-ai-nd.onrender.com/" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                Live Demo
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- 03. KRUSHISARATHI -->
+          <article class="project-card glass-card">
+
+            <div class="project-symbol teal">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+
+            <div class="tag-list">
+              <span>Computer Vision</span>
+              <span>Machine Learning</span>
+              <span>Agriculture</span>
+            </div>
+
+            <h3>KrushiSarathi – Plant Disease Detection</h3>
+
+            <p>
+              A machine learning-based agricultural solution that
+              classifies plant diseases from leaf images using image
+              preprocessing, feature extraction and classification
+              techniques.
+            </p>
+
+            <div class="project-tech">
+              Python · OpenCV · Scikit-learn · HOG · LBP · NumPy
+            </div>
+
+            <ul>
+              <li>Plant disease classification across 15 classes.</li>
+              <li>Approximately 7,025 dataset images.</li>
+              <li>HOG feature extraction.</li>
+              <li>RGB / HSV and LBP feature engineering.</li>
+              <li>Approximately 85% model accuracy.</li>
+            </ul>
+
+            <div class="project-status completed-status">
+              <span class="status-dot"></span>
+              Model Developed
+            </div>
+
+            <div class="project-actions">
+              <a class="project-btn github-btn" href="https://github.com/Onkar-p/krushisarathi" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+
+          </article>
+
+
+          <!-- 04. VAYU MITRA -->
+          <article class="project-card glass-card">
+
+            <div class="project-symbol orange">
+              <i class="fa-solid fa-wind"></i>
+            </div>
+
+            <div class="tag-list">
+              <span>Predictive Analytics</span>
+              <span>Machine Learning</span>
+              <span>Environment</span>
+            </div>
+
+            <h3>Vayu-Mitra – Air Quality Prediction</h3>
+
+            <p>
+              An environmental prediction application that uses
+              machine learning algorithms to estimate air quality
+              and provide pollution insights and awareness-based
+              recommendations.
+            </p>
+
+            <div class="project-tech">
+              Python · Pandas · NumPy · Scikit-learn · Flask
+            </div>
+
+            <ul>
+              <li>Air Quality Index prediction.</li>
+              <li>Environmental data preprocessing.</li>
+              <li>Random Forest and Linear Regression.</li>
+              <li>Pollution insights and advisories.</li>
+              <li>Web-based prediction interface.</li>
+            </ul>
+
+            <div class="project-status completed-status">
+              <span class="status-dot"></span>
+              Project
+            </div>
+
+            <div class="project-actions">
+              <a class="project-btn github-btn" href="https://github.com/Onkar-p/air-quality-predictor" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">MY ACADEMIC JOURNEY</span>
+          <h2>My <span class="gradient-text">Education</span></h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="education-card glass-card">
+            <span class="education-date">2025 – 2028</span>
+            <div class="card-icon purple"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>Bachelor of Technology</h3>
+            <h4>Information Technology</h4>
+            <p class="institution">MGM College of Engineering, Nanded</p>
+            <p>
+              Pursuing a B.Tech in Information Technology, building a
+              foundation in programming, data structures, algorithms,
+              web technologies and software engineering.
+            </p>
+            <div class="education-result"><strong>7.1 CGPA</strong><span>Up to 4th Semester</span></div>
+          </article>
+
+          <article class="education-card glass-card">
+            <span class="education-date">June 2022 – June 2026</span>
+            <div class="card-icon teal"><i class="fa-solid fa-book-open"></i></div>
+            <h3>Diploma</h3>
+            <h4>Information Technology</h4>
+            <p class="institution">Government Polytechnic, Nanded</p>
+            <p>
+              Gained technical knowledge in programming, networking,
+              database management and computer systems. Developed
+              problem-solving skills and a foundation in software development.
+            </p>
+            <div class="education-result"><strong>85.25%</strong><span>Completed</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">LEARNING & GROWTH</span>
+          <h2>My <span class="gradient-text">Certifications</span></h2>
+        </div>
+
+        <div class="certifications-grid">
+          <article class="certificate-card glass-card">
+            <span class="certificate-number">01</span>
+            <div class="card-icon purple"><i class="fa-solid fa-brain"></i></div>
+            <p class="certificate-provider">IBM</p>
+            <h3>Machine Learning with Python</h3>
+            <p>Machine learning concepts and practical implementation using Python.</p>
+            <button class="certificate-link" data-certificate="images/ml.jpeg"
+              data-title="Machine Learning with Python - IBM">View Certificate ↗</button>
+          </article>
+
+          <article class="certificate-card glass-card">
+            <span class="certificate-number">02</span>
+            <div class="card-icon teal"><i class="fa-brands fa-python"></i></div>
+            <p class="certificate-provider">INFOSYS SPRINGBOARD</p>
+            <h3>Python, NumPy & Pandas</h3>
+            <p>Python programming and essential tools for data analysis and manipulation.</p>
+            <button class="certificate-link" data-certificate="images/image.png"
+              data-title="Python, NumPy & Pandas - Infosys">View Certificate ↗</button>
+          </article>
+
+          <article class="certificate-card glass-card">
+            <span class="certificate-number">03</span>
+            <div class="card-icon orange"><i class="fa-solid fa-code"></i></div>
+            <p class="certificate-provider">UDEMY</p>
+            <h3>Full Stack Web Development</h3>
+            <p>Web development concepts and application-building skills.</p>
+            <button class="certificate-link" data-certificate="images/1781340922709.jpeg"
+              data-title="Full Stack Web Development - Udemy">View Certificate ↗</button>
+          </article>
+
+          <article class="certificate-card glass-card">
+            <span class="certificate-number">04</span>
+            <div class="card-icon purple"><i class="fa-brands fa-php"></i></div>
+            <p class="certificate-provider">SPOKEN TUTORIAL</p>
+            <h3>PHP & MySQL</h3>
+            <p>Database fundamentals and server-side development.</p>
+            <button class="certificate-link" data-certificate="images/php.jpeg"
+              data-title="PHP & MySQL - Spoken Tutorial">View Certificate ↗</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATE MODAL -->
+    <div class="modal" id="certificateModal" aria-hidden="true">
+      <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="certificateTitle">
+        <button class="modal-close" id="closeCertificate" aria-label="Close">&times;</button>
+        <h2 id="certificateTitle">Certificate</h2>
+        <img id="certificateImage" src="" alt="Certificate preview">
+        <a id="openFullCertificate" href="#" target="_blank" rel="noopener noreferrer">Open full image ↗</a>
+      </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">GET IN TOUCH</span>
+          <h2>Let's <span class="gradient-text">Connect</span></h2>
+          <p>Have an opportunity or a project in mind? Let's talk.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Let's build something meaningful.</h3>
+            <p>
+              I'm open to internships, opportunities and exciting ML/AI
+              projects. My inbox is always open!
+            </p>
+
+            <a class="contact-item" href="mailto:onkarpurjalkar90.40@gmail.com">
+              <i class="fa-regular fa-envelope"></i>
+              <span><small>Email</small>onkarpurjalkar90.40@gmail.com</span>
+            </a>
+            <a class="contact-item" href="https://github.com/Onkar-p" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github"></i>
+              <span><small>GitHub</small>github.com/Onkar-p</span>
+            </a>
+            <a class="contact-item" href="https://linkedin.com/in/onkar-purjalkar-b63b74391" target="_blank"
+              rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin"></i>
+              <span><small>LinkedIn</small>onkar-purjalkar</span>
+            </a>
+          </div>
+
+          <form class="contact-form glass-card" id="contactForm">
+            <label for="name">Your Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+            <button type="submit" class="btn btn-primary">
+              Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">&lt;<span>OP</span>/&gt;</a>
+    <p>Designed & Built with ❤️ by Onkar Purjalkar</p>
+    <p class="copyright">© 2027 Onkar Purjalkar. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="app.js"></script>
 </body>
 
 </html>
